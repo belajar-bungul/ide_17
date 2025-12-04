@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_ara_task_link,ara.task.link,ara_gantt_base.model_ara_task_link,base.group_user,1,1,1,1
+access_ara_week_days,ara.week.days,ara_gantt_base.model_ara_week_days,base.group_user,1,1,1,1
+access_ara_gantt_base_import_wizard,ara.gantt.base.import.wizard,ara_gantt_base.model_ara_gantt_base_import_wizard,base.group_user,1,1,1,1

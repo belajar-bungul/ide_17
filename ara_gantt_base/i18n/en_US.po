@@ -1,0 +1,602 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ara_gantt_view_base
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 14.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2021-04-23 04:51+0000\n"
+"PO-Revision-Date: 2021-04-23 04:51+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/xml/ara_gantt_view.xml:0
+#, python-format
+msgid "15 Min"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/xml/ara_gantt_view.xml:0
+#, python-format
+msgid "2 Hr"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/xml/ara_gantt_view.xml:0
+#, python-format
+msgid "30 Min"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/xml/ara_gantt_view.xml:0
+#, python-format
+msgid "4 Hr"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/xml/ara_gantt_view.xml:0
+#, python-format
+msgid "8 Hr"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#: model:ir.model,name:ara_gantt_view_base.model_ir_actions_act_window_view
+msgid "Action Window View"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/js/ara_gantt_controller.js:0
+#, python-format
+msgid "Are you sure to delete this record?"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#: model:ir.model.fields.selection,name:ara_gantt_view_base.selection__res_config_settings__ara_gantt_theme__dhtmlxgantt_broadway_css
+msgid "Broadway"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#: model:ir.model,name:ara_gantt_view_base.model_res_config_settings
+msgid "Config Settings"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/js/ara_gantt_renderer.js:0
+#: code:addons/ara_gantt_view_base/static/src/js/ara_gantt_renderer.js:0
+#, python-format
+msgid "Constraint Date : "
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/js/ara_gantt_renderer.js:0
+#: code:addons/ara_gantt_view_base/static/src/js/ara_gantt_renderer.js:0
+#, python-format
+msgid "Constraint Type : "
+msgstr ""
+
+#. module: ara_gantt_view_base
+#: model:ir.model.fields.selection,name:ara_gantt_view_base.selection__res_config_settings__ara_gantt_theme__dhtmlxgantt_contrast_black_css
+msgid "Contrast Black"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#: model:ir.model.fields.selection,name:ara_gantt_view_base.selection__res_config_settings__ara_gantt_theme__dhtmlxgantt_contrast_white_css
+msgid "Contrast White"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/js/ara_gantt_controller.js:0
+#: code:addons/ara_gantt_view_base/static/src/xml/ara_gantt_view.xml:0
+#, python-format
+msgid "Create"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#: model:ir.model.fields,field_description:ara_gantt_view_base.field_ara_task_link__create_uid
+#: model:ir.model.fields,field_description:ara_gantt_view_base.field_ara_week_days__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#: model:ir.model.fields,field_description:ara_gantt_view_base.field_ara_task_link__create_date
+#: model:ir.model.fields,field_description:ara_gantt_view_base.field_ara_week_days__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/xml/ara_gantt_view.xml:0
+#: code:addons/ara_gantt_view_base/static/src/xml/ara_gantt_view.xml:0
+#, python-format
+msgid "Critical Path"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/xml/ara_gantt_view.xml:0
+#: model:ir.model.fields,field_description:ara_gantt_view_base.field_ara_week_days__ara_day_name
+#, python-format
+msgid "Day"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/xml/ara_gantt_view.xml:0
+#: code:addons/ara_gantt_view_base/static/src/xml/ara_gantt_view.xml:0
+#, python-format
+msgid "Days Off"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/xml/ara_gantt_view.xml:0
+#: code:addons/ara_gantt_view_base/static/src/xml/ara_gantt_view.xml:0
+#, python-format
+msgid "Deadline"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/js/ara_gantt_renderer.js:0
+#: code:addons/ara_gantt_view_base/static/src/js/ara_gantt_renderer.js:0
+#, python-format
+msgid "Deadline : "
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/xml/ara_gantt_view.xml:0
+#: model:ir.model.fields.selection,name:ara_gantt_view_base.selection__res_config_settings__ara_gantt_theme__dhtmlxgantt_terrace_css
+#, python-format
+msgid "Default"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#: model:ir.model.fields,field_description:ara_gantt_view_base.field_ir_actions_act_window_view__display_name
+#: model:ir.model.fields,field_description:ara_gantt_view_base.field_ir_ui_view__display_name
+#: model:ir.model.fields,field_description:ara_gantt_view_base.field_ara_task_link__display_name
+#: model:ir.model.fields,field_description:ara_gantt_view_base.field_ara_week_days__display_name
+#: model:ir.model.fields,field_description:ara_gantt_view_base.field_res_config_settings__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/xml/ara_gantt_view.xml:0
+#: code:addons/ara_gantt_view_base/static/src/xml/ara_gantt_view.xml:0
+#, python-format
+msgid "Duration"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/js/ara_gantt_renderer.js:0
+#: code:addons/ara_gantt_view_base/static/src/js/ara_gantt_renderer.js:0
+#, python-format
+msgid "Duration :"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/xml/ara_gantt_view.xml:0
+#, python-format
+msgid "Duration Asc"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/xml/ara_gantt_view.xml:0
+#, python-format
+msgid "Duration Desc"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/js/ara_gantt_controller.js:0
+#, python-format
+msgid "Edit"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#: model:ir.model.fields,field_description:ara_gantt_view_base.field_res_config_settings__ara_gantt_rtl
+msgid "Enable RTL"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/js/ara_gantt_renderer.js:0
+#: code:addons/ara_gantt_view_base/static/src/js/ara_gantt_renderer.js:0
+#, python-format
+msgid "End Date : "
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/xml/ara_gantt_view.xml:0
+#, python-format
+msgid "Excel"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/xml/ara_gantt_view.xml:0
+#, python-format
+msgid "Export"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#: model:ir.model.fields.selection,name:ara_gantt_view_base.selection__ara_task_link__ara_task_link_type__2
+msgid "Finish to finish"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#: model:ir.model.fields.selection,name:ara_gantt_view_base.selection__ara_task_link__ara_task_link_type__0
+msgid "Finish to start"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/js/ara_gantt_controller.js:0
+#, python-format
+msgid "Format not available"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#: model:ir.model.fields.selection,name:ara_gantt_view_base.selection__ir_actions_act_window_view__view_mode__ara_gantt
+#: model:ir.model.fields.selection,name:ara_gantt_view_base.selection__ir_ui_view__type__ara_gantt
+msgid "Gantt"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/js/ara_gantt_view.js:0
+#: code:addons/ara_gantt_view_base/static/src/js/ara_gantt_view.js:0
+#, python-format
+msgid "Gantt View"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#: model:ir.model.fields,field_description:ara_gantt_view_base.field_res_config_settings__ara_gantt_theme
+#: model_terms:ir.ui.view,arch_db:ara_gantt_view_base.ara_res_config_settings_view_form
+msgid "Gantt View Theme"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/xml/ara_gantt_view.xml:0
+#, python-format
+msgid "Graph Overlay"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/xml/ara_gantt_view.xml:0
+#, python-format
+msgid "Graph overlay"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/xml/ara_gantt_view.xml:0
+#: code:addons/ara_gantt_view_base/static/src/xml/ara_gantt_view.xml:0
+#, python-format
+msgid "Grid"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#: model:ir.model.fields,field_description:ara_gantt_view_base.field_ir_actions_act_window_view__id
+#: model:ir.model.fields,field_description:ara_gantt_view_base.field_ir_ui_view__id
+#: model:ir.model.fields,field_description:ara_gantt_view_base.field_ara_task_link__id
+#: model:ir.model.fields,field_description:ara_gantt_view_base.field_ara_week_days__id
+#: model:ir.model.fields,field_description:ara_gantt_view_base.field_res_config_settings__id
+msgid "ID"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/xml/ara_gantt_view.xml:0
+#, python-format
+msgid "JSON"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#: model:ir.model.fields,field_description:ara_gantt_view_base.field_ara_week_days__ara_day_no
+msgid "Ks Day No"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#: model:ir.model,name:ara_gantt_view_base.model_ara_task_link
+msgid "Ks Gantt Task Linking"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#: model_terms:ir.ui.view,arch_db:ara_gantt_view_base.ara_res_config_settings_view_form
+msgid "Ksolves Gantt View Settings"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#: model:ir.model.fields,field_description:ara_gantt_view_base.field_ir_actions_act_window_view____last_update
+#: model:ir.model.fields,field_description:ara_gantt_view_base.field_ir_ui_view____last_update
+#: model:ir.model.fields,field_description:ara_gantt_view_base.field_ara_task_link____last_update
+#: model:ir.model.fields,field_description:ara_gantt_view_base.field_ara_week_days____last_update
+#: model:ir.model.fields,field_description:ara_gantt_view_base.field_res_config_settings____last_update
+msgid "Last Modified on"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#: model:ir.model.fields,field_description:ara_gantt_view_base.field_ara_task_link__write_uid
+#: model:ir.model.fields,field_description:ara_gantt_view_base.field_ara_week_days__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#: model:ir.model.fields,field_description:ara_gantt_view_base.field_ara_task_link__write_date
+#: model:ir.model.fields,field_description:ara_gantt_view_base.field_ara_week_days__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/xml/ara_gantt_view.xml:0
+#, python-format
+msgid ""
+"MS\n"
+"                            Project (XML)"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/xml/ara_gantt_view.xml:0
+#, python-format
+msgid "Main actions"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#: model:ir.model.fields.selection,name:ara_gantt_view_base.selection__res_config_settings__ara_gantt_theme__dhtmlxgantt_material_css
+msgid "Material"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#: model:ir.model.fields.selection,name:ara_gantt_view_base.selection__res_config_settings__ara_gantt_theme__dhtmlxgantt_meadow_css
+msgid "Meadow"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/xml/ara_gantt_view.xml:0
+#, python-format
+msgid "Month"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/xml/ara_gantt_view.xml:0
+#, python-format
+msgid "Name Asc"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/xml/ara_gantt_view.xml:0
+#, python-format
+msgid "Name Desc"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/xml/ara_gantt_view.xml:0
+#, python-format
+msgid "New To Old"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/xml/ara_gantt_view.xml:0
+#, python-format
+msgid "Old To New"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/xml/ara_gantt_view.xml:0
+#, python-format
+msgid "PDF"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/xml/ara_gantt_view.xml:0
+#, python-format
+msgid "PNG"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/xml/ara_gantt_view.xml:0
+#, python-format
+msgid "PrimaveraP6"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/js/ara_gantt_renderer.js:0
+#: code:addons/ara_gantt_view_base/static/src/js/ara_gantt_renderer.js:0
+#, python-format
+msgid "Progress : "
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/xml/ara_gantt_view.xml:0
+#, python-format
+msgid "Quarter"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/xml/ara_recommend_color_picker.xml:0
+#, python-format
+msgid "Recommended Colors"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/xml/ara_gantt_view.xml:0
+#: code:addons/ara_gantt_view_base/static/src/xml/ara_gantt_view.xml:0
+#, python-format
+msgid "Resource Panel"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#: model:ir.model.fields.selection,name:ara_gantt_view_base.selection__res_config_settings__ara_gantt_theme__dhtmlxgantt_skyblue_css
+msgid "Sky Blue"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/xml/ara_gantt_view.xml:0
+#, python-format
+msgid "Sort:"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/js/ara_gantt_renderer.js:0
+#: code:addons/ara_gantt_view_base/static/src/js/ara_gantt_renderer.js:0
+#, python-format
+msgid "Stage : "
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/js/ara_gantt_renderer.js:0
+#: code:addons/ara_gantt_view_base/static/src/js/ara_gantt_renderer.js:0
+#, python-format
+msgid "Start Date : "
+msgstr ""
+
+#. module: ara_gantt_view_base
+#: model:ir.model.fields.selection,name:ara_gantt_view_base.selection__ara_task_link__ara_task_link_type__3
+msgid "Start to finish"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#: model:ir.model.fields.selection,name:ara_gantt_view_base.selection__ara_task_link__ara_task_link_type__1
+msgid "Start to start"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/js/ara_gantt_renderer.js:0
+#: code:addons/ara_gantt_view_base/static/src/js/ara_gantt_renderer.js:0
+#, python-format
+msgid "Task : "
+msgstr ""
+
+#. module: ara_gantt_view_base
+#: model:ir.model.fields,field_description:ara_gantt_view_base.field_ara_task_link__ara_task_link_type
+msgid "Task Link Type"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/xml/ara_gantt_view.xml:0
+#, python-format
+msgid "Today"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#: model:ir.model,name:ara_gantt_view_base.model_ir_ui_view
+msgid "View"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#: model:ir.model.fields,field_description:ara_gantt_view_base.field_ir_actions_act_window_view__view_mode
+#: model:ir.model.fields,field_description:ara_gantt_view_base.field_ir_ui_view__type
+msgid "View Type"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/js/ara_gantt_renderer.js:0
+#, python-format
+msgid ""
+"We are not able to show graph for large duration, please change the view "
+"scale"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/xml/ara_gantt_view.xml:0
+#, python-format
+msgid "Week"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#: model:ir.model,name:ara_gantt_view_base.model_ara_week_days
+msgid "Week Days"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/xml/ara_gantt_view.xml:0
+#, python-format
+msgid "Year"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/js/ara_gantt_controller.js:0
+#, python-format
+msgid "You can't create link task with group"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/js/ara_gantt_controller.js:0
+#, python-format
+msgid "You can't create link with other project"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/js/ara_gantt_controller.js:0
+#, python-format
+msgid "You can't create link with project and group"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/xml/ara_gantt_view.xml:0
+#, python-format
+msgid "Zoom To Fit"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/xml/ara_gantt_view.xml:0
+#, python-format
+msgid "Zoom to fit"
+msgstr ""
+
+#. module: ara_gantt_view_base
+#. openerp-web
+#: code:addons/ara_gantt_view_base/static/src/xml/ara_gantt_view.xml:0
+#, python-format
+msgid "iCal"
+msgstr ""

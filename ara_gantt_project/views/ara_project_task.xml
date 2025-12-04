@@ -1,0 +1,58 @@
+<odoo>
+    <data>
+        <!-- Inherit Form View to Modify it -->
+        <record id="ara_view_task_form" model="ir.ui.view">
+            <field name="name">ara Task Form View</field>
+            <field name="model">project.task</field>
+            <field name="inherit_id" ref="project.view_task_form2"/>
+            <field name="arch" type="xml">
+                <xpath expr="//header" position="inside">
+                    <!-- '&lt;' means '<' -->
+                    <button name="ara_action_send_email_task" type="object" class="btn btn-secondary"
+                            invisible="(progress &lt;= 90)" string="Send Email" groups="hr_timesheet.group_hr_timesheet_user"/>
+                </xpath>
+                <xpath expr="//notebook//page[@name='description_page']" position="after">
+                    <page name="ara_gantt_task_setting" string="Gantt Detail">
+                        <group>
+                            <group>
+                                <field name="ara_task_unschedule"/>
+                                <field name="ara_task_type"/>
+                                <field name="ara_enable_task_duration" widget="boolean_toggle"
+                                       invisible="ara_task_type ==  'milestone'"/>
+                                <field name="ara_start_datetime"
+                                       readonly="ara_schedule_mode == 'auto'" force_save="1"/>
+                                <field name="ara_task_duration"
+                                       invisible="(ara_enable_task_duration == False) or (ara_task_type == 'milestone')"/>
+                                <field name="ara_end_datetime"
+                                       readonly="(ara_schedule_mode == 'auto') or (ara_enable_task_duration == True)"
+                                       invisible="ara_task_type == 'milestone'" force_save="1"/>
+                                <field name="ara_work_duration"
+                                       invisible="ara_enable_task_duration == True"/>
+                                <field name="ara_resource_hours_per_day"/>
+                            </group>
+                            <group>
+                                <field name="ara_schedule_mode" widget="radio"/>
+                                <field name="ara_constraint_task_type"/>
+                                <field name="ara_constraint_task_date"
+                                       invisible="ara_constraint_task_type in ('asap', 'alap', False)"
+                                       required="ara_constraint_task_type not in ('asap', 'alap', False)"/>
+                            </group>
+                        </group>
+                    </page>
+                </xpath>
+                <xpath expr="//notebook//page[@name='extra_info']" position="before">
+                    <page name="ara_gantt_task_link" string="Link Task">
+                        <field name="ara_task_link_ids">
+                            <tree editable="bottom">
+                                <field name="ara_target_task_id"/>
+                                <field name="ara_task_link_type"/>
+                                <field name="ara_lag_days"/>
+                            </tree>
+                        </field>
+                    </page>
+                </xpath>
+            </field>
+        </record>
+
+    </data>
+</odoo>

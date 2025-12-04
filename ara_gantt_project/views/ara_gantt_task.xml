@@ -1,0 +1,54 @@
+<odoo>
+    <data>
+        <!-- Project Task Gantt View -->
+        <record id="ara_task_view_gantt" model="ir.ui.view">
+            <field name="name">Project Task Gantt View</field>
+            <field name="model">project.task</field>
+            <field name="arch" type="xml">
+                <ara_gantt
+                        ara_task_start_date="ara_start_datetime"
+                        ara_task_end_date="ara_end_datetime"
+                        ara_task_id="id"
+                        ara_task_name="name"
+                        ara_task_color="ara_color"
+                        ara_task_link="ara_task_link_json"
+                        ara_task_link_info='{
+                        "ara_link_source": "ara_source_task_id",
+                        "ara_link_target": "ara_target_task_id"
+                    }'
+                        ara_task_parent="parent_id"
+                        ara_mark_as_important="priority"
+                        ara_work_duration="ara_work_duration"
+                        ara_task_deadline="date_deadline"
+                        ara_task_progress="progress"
+                        ara_parent_task="parent_id"
+                        ara_allow_subtask="ara_allow_subtask"
+                        ara_schedule_mode="ara_schedule_mode"
+                        ara_task_stage_id="stage_id"
+                        ara_unschedule="ara_task_unschedule"
+                        ara_constraint_task_type="ara_constraint_task_type"
+                        ara_constraint_task_date="ara_constraint_task_date"
+                        ara_owner_task="user_ids"
+                        ara_resource_hours_per_day="ara_resource_hours_per_day"
+                        ara_resource_hours_available="ara_resource_hours_available"
+                        ara_task_type="ara_task_type"
+                        sequence="sequence"
+                        project_id="project_id"
+                        partner_id="partner_id"
+                        company_id="company_id"
+                        ara_enable_task_duration="ara_enable_task_duration"
+                        ara_user_id = 'ara_user_ids'
+                        planned_hours = 'planned_hours'
+                >
+                    <field name="planned_hours"/>
+                </ara_gantt>
+            </field>
+        </record>
+
+        <!-- All Project Task Act Window -->
+        <record id="project.act_project_project_2_project_task_all" model="ir.actions.act_window">
+            <field name="view_mode">kanban,tree,form,calendar,pivot,graph,activity,ara_gantt</field>
+        </record>
+
+    </data>
+</odoo>
